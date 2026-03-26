@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kompeteai"
+version = "0.1.0"
+description = "Unofficial implementation of KompeteAI: Accelerated Autonomous Multi-Agent System for ML Pipeline Generation (arXiv:2508.10177)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
